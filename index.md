@@ -1,5 +1,11 @@
 # Riki Otaki
 <style>
+.job-market {
+  padding: 12px 16px;
+  border-left: 4px solid #0969da;
+  background: #eef6ff;
+  color: #172b42;
+}
 @media (max-width: 768px) {
   .profile-container {
     flex-direction: column !important;
@@ -31,17 +37,15 @@
 
 I am a fifth-year Ph.D. candidate in Computer Science at the University of Chicago and a [**MongoDB PhD Fellow**](https://www.mongodb.com/company/blog/innovation/announcing-the-2026-mongodb-phd-fellowship-recipients). I work with my advisor, Prof. [Aaron J. Elmore](https://people.cs.uchicago.edu/~aelmore), and collaborate closely with Dr. [Goetz Graefe](https://scholar.google.com/citations?hl=en&user=pdDeRScAAAAJ&view_op=list_works&sortby=pubdate) (Google).
 
-**I’m looking for full-time research and software engineering positions starting in summer 2027.**
+<p class="job-market"><strong>I’m on the job market!</strong> I’m looking for full-time research and software engineering positions starting in summer 2027.</p>
 
-I build **resource-efficient database systems** for cloud workloads, with a focus on memory, compute, and I/O efficiency.
+I build **resource-efficient database systems** for cloud workloads, focusing on memory, compute, and I/O efficiency.
 
-* **Paged query execution** lets queries spill intermediate results to disk one page at a time as memory fills up.
-* **Physical address hints** speed up record access by letting the database skip index and buffer pool lookups when a hint is valid.
-* **Skew-resilient parallel sorting** uses a sparse index to balance both key counts and I/O volume across workers.
+* **Query execution** — Fine-grained spilling through paged memory management.
+* **Transaction processing** — Fast record access through physical address hints.
+* **Parallel sorting** — Skew-resilient partitioning that balances computation and I/O.
 
 My work has been accepted at VLDB, SIGMOD, and CIDR.
-
-Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Aerospace Engineering at the University of Tokyo.
 
 [Google Scholar](https://scholar.google.com/citations?user=tTa7P2MAAAAJ&hl=en) | [LinkedIn](https://linkedin.com/in/riki-otaki-b25a73346) | [GitHub](https://github.com/rotaki)
 
