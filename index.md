@@ -29,13 +29,27 @@
 
 ---
 
-I am a fourth-year Ph.D. student in Computer Science at the University of Chicago and a [**MongoDB PhD Fellow**](https://www.mongodb.com/company/blog/innovation/announcing-the-2026-mongodb-phd-fellowship-recipients), advised by Prof. [Aaron J. Elmore](https://people.cs.uchicago.edu/~aelmore) in close collaboration with Dr. [Goetz Graefe](https://scholar.google.com/citations?hl=en&user=pdDeRScAAAAJ&view_op=list_works&sortby=pubdate) (Google). I build the next generation of data systems for cloud workloads, advancing memory and compute efficiency through **paged query execution** with fine-grained spills, **fast address translation via address hints** that narrows the disk-vs.-memory gap, and **memory-efficient, skew-resilient sorting**. My research has appeared at VLDB and CIDR.
+I am a fifth-year Ph.D. candidate in Computer Science at the University of Chicago and a [**MongoDB PhD Fellow**](https://www.mongodb.com/company/blog/innovation/announcing-the-2026-mongodb-phd-fellowship-recipients). I work with my advisor, Prof. [Aaron J. Elmore](https://people.cs.uchicago.edu/~aelmore), and collaborate closely with Dr. [Goetz Graefe](https://scholar.google.com/citations?hl=en&user=pdDeRScAAAAJ&view_op=list_works&sortby=pubdate) (Google).
+
+**I’m looking for full-time research and software engineering positions starting in summer 2027.**
+
+I build **resource-efficient database systems** for cloud workloads, with a focus on memory, compute, and I/O efficiency.
+
+* **Paged query execution** lets queries spill intermediate results to disk one page at a time as memory fills up.
+* **Physical address hints** speed up record access by letting the database skip index and buffer pool lookups when a hint is valid.
+* **Skew-resilient parallel sorting** uses a sparse index to balance both key counts and I/O volume across workers.
+
+My work has been accepted at VLDB, SIGMOD, and CIDR.
 
 Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Aerospace Engineering at the University of Tokyo.
 
 [Google Scholar](https://scholar.google.com/citations?user=tTa7P2MAAAAJ&hl=en) | [LinkedIn](https://linkedin.com/in/riki-otaki-b25a73346) | [GitHub](https://github.com/rotaki)
 
 ## News
+
+* **Dec 2026** — Co-authored paper accepted to SIGMOD 2027: “Multi-Version Hash Tables: Reusing Derived Intermediate Operator State”.
+
+* **Dec 2026** — I successfully defended my Ph.D. dissertation proposal!
 
 * **Aug 2026** — Paper accepted to the special issue on "Disaggregated Memory Systems" of Datenbank-Spektrum: "Locality and Fast Paths in Buffer Pool Translation".
 
@@ -47,6 +61,10 @@ Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Ae
 
 
 ## Publications
+
+* Jun Hyuk Chang, **Riki Otaki**, Guanduo Mu, Aaron J. Elmore, and Goetz Graefe\
+  Multi-Version Hash Tables: Reusing Derived Intermediate Operator State\
+  ACM International Conference on Management of Data (**SIGMOD**), 2027 (accepted)
 
 * **Riki Otaki**, Kathir Meyyappan, Aaron J. Elmore, and Goetz Graefe\
   [Locality and Fast Paths in Buffer Pool Translation](https://link.springer.com/article/10.1007/s13222-026-00558-4)\
@@ -94,6 +112,8 @@ Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Ae
 
 ## Service
 
+* Program Committee Member, Demo Track, EDBT 2027
+
 * Demo Track Reviewer, VLDB 2026
 
 ## Teaching
@@ -121,4 +141,4 @@ Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Ae
 
 ---
 
-Last updated: Sep 6, 2026
+Last updated: Dec 14, 2026
