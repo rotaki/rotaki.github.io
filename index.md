@@ -49,7 +49,7 @@ Prior to my doctoral studies at UChicago, I completed my Bachelor's degree in Ae
 
 * **Dec 2026** — Co-authored paper accepted to SIGMOD 2027: “Multi-Version Hash Tables: Reusing Derived Intermediate Operator State”.
 
-* **Dec 2026** — I successfully defended my Ph.D. dissertation proposal!
+* **Dec 2026** — I passed my Ph.D. proposal exam!
 
 * **Aug 2026** — Paper accepted to the special issue on "Disaggregated Memory Systems" of Datenbank-Spektrum: "Locality and Fast Paths in Buffer Pool Translation".
 
